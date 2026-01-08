@@ -1,0 +1,18 @@
+# RunPod Serverless SDK
+runpod>=1.5.0
+
+# Diffusers 및 관련 라이브러리
+diffusers>=0.27.0
+transformers>=4.37.0
+accelerate>=0.27.0
+
+# PyTorch (Base 이미지에 포함되어 있지만 명시적으로 버전 고정)
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+
+# 이미지 처리
+Pillow>=10.0.0
+
+# 기타 유틸리티
+numpy>=1.24.0

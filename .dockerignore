@@ -1,0 +1,30 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+
+# 환경 변수
+.env
+.env.local
+.env.*
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# 기타
+*.md
+.DS_Store
